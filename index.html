@@ -712,7 +712,7 @@ addEventListener('drop',e=>{e.preventDefault();load(e.dataTransfer.files[0])});
 $('vps').onclick=e=>{if(e.target.dataset.w){S.vp=e.target.dataset.w;save();$('view').style.width=S.vp;document.querySelectorAll('[data-w]').forEach(x=>x.classList.toggle('on',x===e.target))}};
 
 /* ---------- publish & view mode ---------- */
-const PUBLISH_ENDPOINT_URL = "https://script.google.com/macros/s/AKfycbz8ibd2UM_N98L2c3Eo786O-3SC60Uj9WFCbr7z-XIa2Un6TnE6IsNDWy3BCWgiD4zh/exec";   // paste your Apps Script Web App URL (ends in /exec)
+const PUBLISH_ENDPOINT_URL = "https://script.google.com/macros/s/AKfycbxmpMChuo5SoMR3N-pNoTTb4QZ6ASRajaPPLm7W6-jNAxtKBDDpTiGiV7ZkxXd91VEi/exec";   // paste your Apps Script Web App URL (ends in /exec)
 const clean=v=>String(v).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,50);
 const baseUrl=()=>location.href.split(/[?#]/)[0].replace(/index\.html$/,'');
 function snapshot(){
